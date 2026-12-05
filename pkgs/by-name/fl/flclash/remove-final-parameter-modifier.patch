@@ -1,0 +1,24 @@
+diff --git a/lib/views/profiles/custom/groups.dart b/lib/views/profiles/custom/groups.dart
+--- a/lib/views/profiles/custom/groups.dart
++++ b/lib/views/profiles/custom/groups.dart
+@@ -776,7 +776,7 @@
+     TextStyle? titleStyle,
+     Widget? leading,
+     Widget? trailing,
+-    final VoidCallback? onPressed,
++    VoidCallback? onPressed,
+     bool invalid = false,
+   }) {
+     return FormRow(
+diff --git a/lib/views/profiles/custom/rules.dart b/lib/views/profiles/custom/rules.dart
+--- a/lib/views/profiles/custom/rules.dart
++++ b/lib/views/profiles/custom/rules.dart
+@@ -202,7 +202,7 @@
+     TextStyle? titleStyle,
+     Widget? trailing,
+     bool? invalid,
+-    final VoidCallback? onPressed,
++    VoidCallback? onPressed,
+   }) {
+     return FormRow(
+       invalid: invalid ?? false,
